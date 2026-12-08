@@ -11,4 +11,4 @@
 :HL["/arta-preview/images/brand/ArtaLogoMark.svg","image"]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":[]},"h":48,"c":"$Q2"}]]
-0:{"b":"w4uls3Roj2VbnuT8lTMkJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"QvncpRJI5ZkXMseBPZKoV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
