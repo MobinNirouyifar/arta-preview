@@ -1,6 +1,6 @@
-:HL["/arta-preview/_next/static/chunks/12m7y6b7vxpta.css","style"]
+:HL["/arta-preview/_next/static/chunks/3lk5vygdkk3rj.css","style"]
 :HL["/arta-preview/_next/static/chunks/2tpmnmn6xb11q.css","style"]
-:HL["/arta-preview/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/arta-preview/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/arta-preview/_next/static/media/7c42b85337e0c4bb-s.p.012bmydply3go.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/arta-preview/_next/static/media/IRANSansWeb_Bold_FaNum-s.p.2fsys06gc12br.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/arta-preview/_next/static/media/IRANSansWeb_FaNum-s.p.2lfym2x22vjoa.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -11,4 +11,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"bb1","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"products","h":64,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":[]},"h":48,"c":"$Q2"}]]
-0:{"b":"rwzDVLc7MJ9SgfVgYsJLd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"w4uls3Roj2VbnuT8lTMkJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
