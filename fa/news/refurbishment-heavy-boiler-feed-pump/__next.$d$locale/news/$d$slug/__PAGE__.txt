@@ -2,7 +2,7 @@
 4:"/arta-preview/_next/static/chunks/1ua2kfq9s-me6.js"
 5:I[39756,["$4"],"default"]
 6:I[37457,["$4"],"default"]
-d:"/arta-preview/_next/static/chunks/3znnbzm4916l-.js"
+d:"/arta-preview/_next/static/chunks/0re6868y4ukee.js"
 e:"/arta-preview/_next/static/chunks/1j8_far0p6k-_.js"
 f:"/arta-preview/_next/static/chunks/22641csnmtr2x.js"
 10:I[77105,["$d","$e","$f"],"default"]
@@ -18,7 +18,7 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 a:[["children",{"s":{"n":"slug","t":"d","k":"refurbishment-heavy-boiler-feed-pump","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 2:[["children",{"s":"news","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"fa","s":[]},"h":48,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تحویل پکیج بازسازی کامل روتور پمپ فیدواتر بویلر نیروگاه حرارتی"}],["$","meta","1",{"name":"description","content":"طراحی، ساخت شفت جدید و مهندسی معکوس پروانه‌های ۱۱ طبقه با گرید کروم ۱۲٪ همراه با بالانس دینامیکی ISO 1940 Grade 1.0 و تست‌های هیدرواستاتیک کامل."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"QvncpRJI5ZkXMseBPZKoV"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تحویل پکیج بازسازی کامل روتور پمپ فیدواتر بویلر نیروگاه حرارتی"}],["$","meta","1",{"name":"description","content":"طراحی، ساخت شفت جدید و مهندسی معکوس پروانه‌های ۱۱ طبقه با گرید کروم ۱۲٪ همراه با بالانس دینامیکی ISO 1940 Grade 1.0 و تست‌های هیدرواستاتیک کامل."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"jqCYAicYvimPiqFT3F35j"}
 1e:"JournalCommentForm"
 1f:I[55075,["$d","$e","$f"],"$1e"]
 20:I[97367,["$4"],"OutletBoundary"]
