@@ -1,30 +1,29 @@
 3:"$Sreact.fragment"
-4:"/arta-preview/_next/static/chunks/1ua2kfq9s-me6.js"
-5:I[39756,["$4"],"default"]
-6:I[37457,["$4"],"default"]
-d:"/arta-preview/_next/static/chunks/0re6868y4ukee.js"
-e:"/arta-preview/_next/static/chunks/1j8_far0p6k-_.js"
-f:I[77105,["$d","$e"],"default"]
-10:I[97367,["$4"],"OutletBoundary"]
-11:"$Sreact.suspense"
-14:"ViewportBoundary"
-15:I[97367,["$4"],"$14"]
-16:"MetadataBoundary"
-17:I[97367,["$4"],"$16"]
+4:I[7121,[],""]
+5:I[4581,[],""]
+c:"static/chunks/549-a2ff8909443e9193.js"
+d:"static/chunks/app/%5Blocale%5D/industries/%5Bslug%5D/page-c36ea81d8c079053.js"
+e:I[6558,["549","$c","292","$d"],"default"]
+f:I[484,[],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[484,[],"$13"]
+15:"MetadataBoundary"
+16:I[484,[],"$15"]
+7:X
+7:C
 8:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"min-h-[60vh] py-16 sm:py-24 bg-white border-b border-[var(--neutral-200)]","children":["$","div",null,{"className":"mx-auto w-full ps-4 pe-4 sm:ps-6 sm:pe-6 lg:ps-8 lg:pe-8 xl:ps-12 xl:pe-12 max-w-[1440px] ","children":[["$","nav",null,{"aria-label":"Breadcrumb","className":"flex items-center gap-2 font-mono text-xs text-[var(--neutral-500)]","children":[["$","span","0",{"className":"flex items-center gap-2","children":[false,["$","$Le",null,{"href":"/ar","localeCookie":{"name":"NEXT_LOCALE","sameSite":"lax"},"className":"hover:text-[var(--brand-primary)] underline-offset-4 hover:underline","children":"Home"}]]}],["$","span","1",{"className":"flex items-center gap-2","children":[["$","span",null,{"className":"opacity-40","children":"/"}],["$","$Le",null,{"href":"/ar/industries","localeCookie":"$b:0:1:d:r:props:children:0:props:children:props:children:0:props:children:0:props:children:1:props:localeCookie","className":"hover:text-[var(--brand-primary)] underline-offset-4 hover:underline","children":"Industries"}]]}],["$","span","2",{"className":"flex items-center gap-2","children":[["$","span",null,{"className":"opacity-40","children":"/"}],["$","span",null,{"className":"text-[var(--neutral-900)] font-medium","children":"قطع غيار السيارات"}]]}]]}],["$","h1",null,{"className":"mt-8 text-3xl sm:text-5xl font-bold tracking-tight text-[var(--color-ink)]","children":"قطع غيار السيارات"}],["$","p",null,{"className":"mt-4 text-base sm:text-lg text-[var(--neutral-600)] max-w-2xl leading-relaxed","children":"تصميم وتصنيع وإعادة إنتاج قطع الغيار للمركبات الخفيفة والثقيلة وآليات النقل باستخدام عمليات الخراطة والتفريز وCNC الدقيقة والهندسة العكسية ومراقبة الأبعاد."}],["$","div",null,{"className":"mt-8 border border-dashed border-[var(--neutral-300)] p-6 rounded-[2px] bg-[var(--neutral-50)] max-w-xl font-mono text-xs text-[var(--neutral-500)]","children":[["$","div",null,{"className":"flex items-center gap-2","children":[["$","span",null,{"className":"h-1.5 w-1.5 rounded-[1px] bg-[var(--brand-accent)]"}],["$","span",null,{"className":"uppercase tracking-wider","children":"ROUTING STUB // [CLIENT_TO_CONFIRM: FULL DATA]"}]]}],["$","p",null,{"className":"mt-2 text-[11px] leading-relaxed","children":"This route stub enables valid link resolution across all navigation nodes while preserving the B2B engineering conversion funnel."}]]}],["$","div",null,{"className":"mt-12 pt-6 border-t border-[var(--neutral-200)]","children":[["$","span",null,{"className":"font-mono text-[11px] uppercase tracking-wider text-[var(--neutral-400)] block mb-2","children":"Next Step in Engineering Funnel:"}],["$","$Le",null,{"href":"/ar/products","localeCookie":"$b:0:1:d:r:props:children:0:props:children:props:children:0:props:children:0:props:children:1:props:localeCookie","className":"group inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-wider text-[var(--color-primary)] hover:text-[var(--brand-accent)] transition-colors text-sm font-semibold","children":[["$","span",null,{"children":"Dedicated Components for this Industry →"}],["$","span",null,{"aria-hidden":"true","className":"inline-block transition-transform duration-200 ease-out group-hover:translate-x-1 rtl:group-hover:-translate-x-1 rtl:rotate-180","children":"→"}]]}]]}]]}]}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"automotive","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+2:[["children",{"s":"industries","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":["_not-found","_global-error"]},"h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$8"}},"a":"$@18","u":"$@19","b":"oZTgc5s6dMwKaurn0AepI"}
+11:null
+19:true
+8:300
 8:C
-9:X
-c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"min-h-[60vh] py-16 sm:py-24 bg-white border-b border-[var(--neutral-200)]","children":["$","div",null,{"className":"mx-auto w-full ps-4 pe-4 sm:ps-6 sm:pe-6 lg:ps-8 lg:pe-8 xl:ps-12 xl:pe-12 max-w-[1440px] ","children":[["$","nav",null,{"aria-label":"Breadcrumb","className":"flex items-center gap-2 font-mono text-xs text-[var(--neutral-500)]","children":[["$","span","0",{"className":"flex items-center gap-2","children":[false,["$","$Lf",null,{"href":"/ar","localeCookie":{"name":"NEXT_LOCALE","sameSite":"lax"},"className":"hover:text-[var(--brand-primary)] underline-offset-4 hover:underline","children":"Home"}]]}],["$","span","1",{"className":"flex items-center gap-2","children":[["$","span",null,{"className":"opacity-40","children":"/"}],["$","$Lf",null,{"href":"/ar/industries","localeCookie":"$c:0:1:d:r:props:children:0:props:children:props:children:0:props:children:0:props:children:1:props:localeCookie","className":"hover:text-[var(--brand-primary)] underline-offset-4 hover:underline","children":"Industries"}]]}],["$","span","2",{"className":"flex items-center gap-2","children":[["$","span",null,{"className":"opacity-40","children":"/"}],["$","span",null,{"className":"text-[var(--neutral-900)] font-medium","children":"قطع غيار السيارات"}]]}]]}],["$","h1",null,{"className":"mt-8 text-3xl sm:text-5xl font-bold tracking-tight text-[var(--color-ink)]","children":"قطع غيار السيارات"}],["$","p",null,{"className":"mt-4 text-base sm:text-lg text-[var(--neutral-600)] max-w-2xl leading-relaxed","children":"تصميم وتصنيع وإعادة إنتاج قطع الغيار للمركبات الخفيفة والثقيلة وآليات النقل باستخدام عمليات الخراطة والتفريز وCNC الدقيقة والهندسة العكسية ومراقبة الأبعاد."}],["$","div",null,{"className":"mt-8 border border-dashed border-[var(--neutral-300)] p-6 rounded-[2px] bg-[var(--neutral-50)] max-w-xl font-mono text-xs text-[var(--neutral-500)]","children":[["$","div",null,{"className":"flex items-center gap-2","children":[["$","span",null,{"className":"h-1.5 w-1.5 rounded-[1px] bg-[var(--brand-accent)]"}],["$","span",null,{"className":"uppercase tracking-wider","children":"ROUTING STUB // [CLIENT_TO_CONFIRM: FULL DATA]"}]]}],["$","p",null,{"className":"mt-2 text-[11px] leading-relaxed","children":"This route stub enables valid link resolution across all navigation nodes while preserving the B2B engineering conversion funnel."}]]}],["$","div",null,{"className":"mt-12 pt-6 border-t border-[var(--neutral-200)]","children":[["$","span",null,{"className":"font-mono text-[11px] uppercase tracking-wider text-[var(--neutral-400)] block mb-2","children":"Next Step in Engineering Funnel:"}],["$","$Lf",null,{"href":"/ar/products","localeCookie":"$c:0:1:d:r:props:children:0:props:children:props:children:0:props:children:0:props:children:1:props:localeCookie","className":"group inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-wider text-[var(--color-primary)] hover:text-[var(--brand-accent)] transition-colors text-sm font-semibold","children":[["$","span",null,{"children":"Dedicated Components for this Industry →"}],["$","span",null,{"aria-hidden":"true","className":"inline-block transition-transform duration-200 ease-out group-hover:translate-x-1 rtl:group-hover:-translate-x-1 rtl:rotate-180","children":"→"}]]}]]}]]}]}],null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$9"}}]]
-a:[["children",{"s":{"n":"slug","t":"d","k":"automotive","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
-2:[["children",{"s":"industries","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
-1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":[]},"h":48,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$9"}},"a":"$@19","u":"$@1a","b":"jqCYAicYvimPiqFT3F35j"}
-12:null
-1a:true
-9:300
-9:C
-19:0
-b:"$undefined"
-7:"$undefined"
-18:"$undefined"
-13:"$undefined"
+18:0
+a:"$undefined"
+6:"$undefined"
+17:"$undefined"
+12:"$undefined"
